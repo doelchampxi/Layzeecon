@@ -2,7 +2,7 @@
 <resources>
 
     <!-- Splash Screen -->
-    <color name="splashColor">#FFF</color>
+    <color name="splashColor">#F59F0B</color>
     <!-- Shortcut Icons -->
     <color name="shortcutIconBackground">#C2185B</color>
     <color name="shortcutIconForeground">#FFF</color>
