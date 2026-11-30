@@ -22,7 +22,7 @@
         CONFIG: MUZEI
     -->
     <!-- Muzei art source name -->
-    <string name="muzei_art_source_name">Layzee Icon</string>
+    <string name="muzei_art_source_name">Layzeecon</string>
 
     <!-- Muzei art source description -->
     <string name="muzei_art_source_desc">Flat two-color icon pack with 660+ icons. One tile color and a clean white glyph for every app. Fully offline, no internet permission.</string>
@@ -58,7 +58,7 @@
         CONFIG: HOME
     -->
     <!-- Home title. This will be shown in the home page -->
-    <string name="home_title">Layzee Icon</string>
+    <string name="home_title">Layzeecon</string>
 
     <!-- Home image
         If you want to use an image from url, just put the url here
@@ -135,7 +135,7 @@
 
     <!-- Navigation view header text
         Leave empty if you don't want to show any text -->
-    <string name="navigation_view_header_title">Layzee</string>
+    <string name="navigation_view_header_title"></string>
 
 
     <!--

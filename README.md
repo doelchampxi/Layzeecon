@@ -1,4 +1,4 @@
-# Layzee Icon
+# Layzeecon
 
 Flat two-color icon pack for Android launchers. Every icon is one solid tile
 colour with a clean white glyph, drawn at 512 px and shipped as adaptive

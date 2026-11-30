@@ -2,11 +2,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
     <!-- YOUR ICON PACK NAME -->
-    <string name="launcher_label">Layzee Icon</string>
-    <string name="app_name">Layzee Icon</string>
+    <string name="launcher_label">Layzeecon</string>
+    <string name="app_name">Layzeecon</string>
 
-    <string name="theme_title">Layzee Icon</string>
-    <string name="theme_name">Layzee Icon</string>
+    <string name="theme_title">Layzeecon</string>
+    <string name="theme_name">Layzeecon</string>
 
     <string name="theme_author">Bang Kamsi</string>
     <string name="developer_name">Bang Kamsi</string>
