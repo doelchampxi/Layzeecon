@@ -114,7 +114,7 @@
     <color name="bg_facebook_lite">#0D8DF1</color>
     <color name="bg_family_link">#4E7AC4</color>
     <color name="bg_feeder">#138D4E</color>
-    <color name="bg_fennec">#FFC24B</color>
+    <color name="bg_fennec">#EBB245</color>
     <color name="bg_find_my_device">#3F83F2</color>
     <color name="bg_firefox">#FF8032</color>
     <color name="bg_firefox_focus">#1C1133</color>
@@ -662,4 +662,5 @@
     <color name="bg_layzee_icon_mono">#2E3138</color>
     <color name="bg_layzee_finance">#0B6B4F</color>
     <color name="bg_layzee_launcher">#2563EB</color>
+    <color name="bg_orion_store">#6E72E4</color>
 </resources>
