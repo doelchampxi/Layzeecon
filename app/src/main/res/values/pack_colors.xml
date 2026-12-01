@@ -660,4 +660,6 @@
     <color name="bg_lazy_wallet">#0B6B4F</color>
     <color name="bg_layzee_icon">#F59E0B</color>
     <color name="bg_layzee_icon_mono">#2E3138</color>
+    <color name="bg_layzee_finance">#0B6B4F</color>
+    <color name="bg_layzee_launcher">#2563EB</color>
 </resources>
