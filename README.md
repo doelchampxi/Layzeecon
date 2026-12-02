@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="120" alt="Layzeecon icon">
+  <img src="docs/assets/icon.png" width="120" alt="Layzeecon icon">
 </p>
 
 <h1 align="center">Layzeecon</h1>
