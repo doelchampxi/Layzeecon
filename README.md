@@ -1,17 +1,50 @@
-![Layzeecon banner](banner.png)
+<p align="center">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="120" alt="Layzeecon icon">
+</p>
 
-# Layzeecon
+<h1 align="center">Layzeecon</h1>
 
-Flat two-color icon pack for Android launchers. Every icon is one solid tile
-colour with a clean white glyph, drawn at 512 px and shipped as adaptive
-icons (background, foreground and monochrome layers), so any launcher shape
-works and themed icons are supported.
+<p align="center">
+  A flat two-colour icon pack for Android launchers.<br>
+  Every icon is one solid tile colour with a clean white glyph. 100% offline.
+</p>
 
-- 660+ icons, mapped from each app's real launcher component
-- Fully offline: the app holds no INTERNET permission and strips every
-  permission inherited from the dashboard library
-- Works with launchers that support icon packs, including Lawnchair, Nova
-  Launcher, Niagara, Smart Launcher and One UI (via Theme Park)
+<p align="center">
+  <a href="https://github.com/doelchampxi/Layzeecon/releases"><img src="https://img.shields.io/github/v/release/doelchampxi/Layzeecon" alt="Latest release"></a>
+  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache 2.0"></a>
+  <a href="https://github.com/doelchampxi/Layzeecon/actions/workflows/ci.yml"><img src="https://github.com/doelchampxi/Layzeecon/actions/workflows/ci.yml/badge.svg" alt="Build status"></a>
+</p>
+
+<p align="center">
+  <img src="banner.png" alt="Layzeecon icons" width="100%">
+</p>
+
+<p align="center">
+  <a href="#download">Download</a> &bull;
+  <a href="#features">Features</a> &bull;
+  <a href="#why-this-exists">Why this exists</a> &bull;
+  <a href="#privacy">Privacy</a> &bull;
+  <a href="#verify-the-apk">Verify the APK</a> &bull;
+  <a href="#build-from-source">Build from source</a> &bull;
+  <a href="#license">License</a>
+</p>
+
+## Download
+
+<p>
+  <a href="https://github.com/doelchampxi/Layzeecon/releases"><img src="docs/assets/get-it-on-github.png" alt="Get it on GitHub" height="64"></a>
+</p>
+
+The signed APK is published on GitHub Releases, currently the only download channel. Layzeecon can also be tracked with [Obtainium](https://github.com/ImranR98/Obtainium) straight from the Releases page, so new versions are picked up automatically.
+
+## Features
+
+- **660+ flat two-colour icons**, each one a solid tile in the app's own colour with a clean white glyph, drawn at 512 px and shipped as adaptive icons (background, foreground and monochrome layers), so any launcher shape works and themed icons are supported
+- **5,431 launcher components mapped**, matched to each app's real launcher component
+- **Indonesian apps covered**: banking, e-wallet and local service apps that the big icon packs rarely include
+- **Works with launchers that support icon packs**, including Lawnchair, Nova Launcher, Niagara, Smart Launcher and One UI (via Theme Park)
+- **Icon Request built in**: ask for a missing icon from inside the app
+- **English and Indonesian** dashboard, with light and dark themes
 
 ## Why this exists
 
@@ -26,13 +59,46 @@ support, roadmap, or feature promise attached to it. Icon requests are
 welcome through the app's Icon Request feature and are handled in my
 spare time.
 
-## Build
+## Privacy
 
-Requires JDK 21 and Android SDK 36.
+100% offline. The app holds no INTERNET permission and strips every permission inherited from the dashboard library, so it cannot send data anywhere. No accounts, no ads, no tracking. Icon requests are prepared inside the app and sent by you, from your own email app.
 
+## Verify the APK
+
+- Package name: `com.layzee.iconpack`
+- SHA-256 of the signing certificate:
+
+```text
+54:51:E3:A3:16:10:13:8B:50:53:F1:06:41:95:5B:87:
+C7:54:F3:92:98:D6:B2:3A:72:67:02:86:A4:1D:D2:BB
 ```
+
+Every official Layzee app (Layzeefin, Layzeela, Layzeecon, Layzeemon) is signed with this same family certificate.
+
+## Build from source
+
+Requirements: JDK 21 and Android SDK 36.
+
+```bash
+git clone https://github.com/doelchampxi/Layzeecon.git
+cd Layzeecon
 ./gradlew assembleDebug
 ```
+
+## Tech stack
+
+- CandyBar dashboard, vendored and trimmed to this pack's needs
+- Adaptive icon XML with PNG artwork drawn at 512 px
+- Hand-maintained appfilter component mapping
+
+## Contributing
+
+Icon requests are welcome through the app's Icon Request feature. Bug reports are welcome in the Issues tab.
+
+## License
+
+- Source code: Apache License 2.0 (see `LICENSE`)
+- Icon artwork: CC BY-SA 4.0 (see `LICENSE-ARTWORK.md`)
 
 ## Credits
 
@@ -40,8 +106,3 @@ Dashboard: vendored fork of the CandyBar library (Apache License 2.0), trimmed t
 Icon artwork © 2026 Abdul Kamsi, licensed under CC BY-SA 4.0 (see
 LICENSE-ARTWORK.md). The artwork depicts trademarks of their respective
 owners; this pack is not affiliated with or endorsed by them.
-
-## License
-
-- Source code: Apache License 2.0 (see `LICENSE`)
-- Icon artwork: CC BY-SA 4.0 (see `LICENSE-ARTWORK.md`)
