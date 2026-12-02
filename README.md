@@ -13,6 +13,19 @@ works and themed icons are supported.
 - Works with launchers that support icon packs, including Lawnchair, Nova
   Launcher, Niagara, Smart Launcher and One UI (via Theme Park)
 
+## Why this exists
+
+I wanted one consistent icon style across my whole app drawer: the same
+flat tile-and-glyph treatment for every app, including the Indonesian
+banking, e-wallet and local service apps that the big icon packs rarely
+cover. No pack I tried did that, so I drew my own.
+
+This is a personal project, built for my own phone and my own habits.
+It is published in case it is useful to someone else; there is no
+support, roadmap, or feature promise attached to it. Icon requests are
+welcome through the app's Icon Request feature and are handled in my
+spare time.
+
 ## Build
 
 Requires JDK 21 and Android SDK 36.
