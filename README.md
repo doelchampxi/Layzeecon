@@ -1,3 +1,5 @@
+![Layzeecon banner](banner.png)
+
 # Layzeecon
 
 Flat two-color icon pack for Android launchers. Every icon is one solid tile
