@@ -39,8 +39,8 @@ The signed APK is published on GitHub Releases, currently the only download chan
 
 ## Features
 
-- **730+ flat two-colour icons**, each one a solid tile in the app's own colour with a clean white glyph, drawn at 512 px and shipped as adaptive icons (background, foreground and monochrome layers), so any launcher shape works and themed icons are supported
-- **5,506 launcher components mapped**, matched to each app's real launcher component
+- **750+ flat two-colour icons**, each one a solid tile in the app's own colour with a clean white glyph, drawn at 512 px and shipped as adaptive icons (background, foreground and monochrome layers), so any launcher shape works and themed icons are supported
+- **5,529 launcher components mapped**, matched to each app's real launcher component
 - **Indonesian apps covered**: banking, e-wallet and local service apps that the big icon packs rarely include
 - **Works with launchers that support icon packs**, including Lawnchair, Nova Launcher, Niagara, Smart Launcher and One UI (via Theme Park)
 - **Icon Request built in**: ask for a missing icon from inside the app
