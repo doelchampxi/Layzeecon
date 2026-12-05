@@ -9,6 +9,7 @@
     <color name="bg_airbnb">#FF385C</color>
     <color name="bg_ajaib">#3B83F9</color>
     <color name="bg_akulaku">#E61F1A</color>
+    <color name="bg_al_quran_indonesia">#1C9888</color>
     <color name="bg_alfagift">#EA2629</color>
     <color name="bg_ali_express">#FF2651</color>
     <color name="bg_alibaba">#FF6600</color>
@@ -42,6 +43,7 @@
     <color name="bg_bejeweled_blitz">#FD9659</color>
     <color name="bg_bejeweled_classic">#671034</color>
     <color name="bg_bejeweled_stars">#0EC3FF</color>
+    <color name="bg_bibit">#00A868</color>
     <color name="bg_bigo_live">#19B4B4</color>
     <color name="bg_bili_bili">#0F92EF</color>
     <color name="bg_bima_plus">#E57164</color>
@@ -66,6 +68,8 @@
     <color name="bg_bukalapak">#E31E53</color>
     <color name="bg_bus_simulator_id">#282C4D</color>
     <color name="bg_business_suite">#0173ED</color>
+    <color name="bg_byond">#ECB030</color>
+    <color name="bg_call_of_duty">#3D9DCA</color>
     <color name="bg_cam_scanner">#08192D</color>
     <color name="bg_candy_crush_saga">#188AD3</color>
     <color name="bg_canta">#C91616</color>
@@ -95,6 +99,7 @@
     <color name="bg_dentist">#9DDF24</color>
     <color name="bg_digital_korlantas">#415EB2</color>
     <color name="bg_disney_plus">#0A4A5C</color>
+    <color name="bg_disney_plus_hotstar">#094F60</color>
     <color name="bg_dola">#8A55C7</color>
     <color name="bg_dolphin_emulator">#2191E6</color>
     <color name="bg_dominos_pizza">#22A3EB</color>
@@ -268,6 +273,7 @@
     <color name="bg_kalender_saya">#E84779</color>
     <color name="bg_kee_pass_dx">#42A146</color>
     <color name="bg_kfcku">#F5002B</color>
+    <color name="bg_kick">#333333</color>
     <color name="bg_kids_learn">#F9D90B</color>
     <color name="bg_kids_puzzles_2">#FFA50B</color>
     <color name="bg_kindle">#5AA9CC</color>
@@ -300,8 +306,10 @@
     <color name="bg_lightroom">#2A2A72</color>
     <color name="bg_limbo">#707070</color>
     <color name="bg_line">#06C754</color>
+    <color name="bg_line_bank">#10CC34</color>
     <color name="bg_lingokids">#9EE3F5</color>
     <color name="bg_link_aja">#ED1B24</color>
+    <color name="bg_linkedin">#0864C0</color>
     <color name="bg_litmatch">#11B5B2</color>
     <color name="bg_little_nightmares">#131820</color>
     <color name="bg_livin">#EFB21D</color>
@@ -310,6 +318,7 @@
     <color name="bg_luanti">#4E9A09</color>
     <color name="bg_ludo_king">#CCA30D</color>
     <color name="bg_lumo">#6D4AFF</color>
+    <color name="bg_m_pajak">#202C5C</color>
     <color name="bg_ma_xstream">#FE0024</color>
     <color name="bg_magic_chess_go_go">#F07E0C</color>
     <color name="bg_magic_tiles3">#5C66A2</color>
@@ -385,6 +394,7 @@
     <color name="bg_notesnook">#333333</color>
     <color name="bg_notion">#272727</color>
     <color name="bg_novel_toon">#279EFA</color>
+    <color name="bg_nu_online">#303030</color>
     <color name="bg_nusuk">#C5A369</color>
     <color name="bg_nuvio">#333333</color>
     <color name="bg_obtainium">#6A3CBA</color>
@@ -440,6 +450,7 @@
     <color name="bg_play_books">#1F5EB4</color>
     <color name="bg_play_games">#005929</color>
     <color name="bg_play_store">#48FF48</color>
+    <color name="bg_pln_mobile">#046C9C</color>
     <color name="bg_poco_launcher">#334EF7</color>
     <color name="bg_pointillist">#444488</color>
     <color name="bg_poweramp">#3A3845</color>
@@ -522,6 +533,7 @@
     <color name="bg_samsung_tv_plus">#9F9113</color>
     <color name="bg_samsung_voice_recorder">#F57B37</color>
     <color name="bg_samsung_wallet">#4E3DEB</color>
+    <color name="bg_satusehat">#00B0AC</color>
     <color name="bg_school_party_craft">#6D94C4</color>
     <color name="bg_scribd">#098547</color>
     <color name="bg_sd_maid_se">#414941</color>
@@ -647,6 +659,7 @@
     <color name="bg_vn_video_editor">#333333</color>
     <color name="bg_warp">#1F5EB2</color>
     <color name="bg_wattpad">#FE5009</color>
+    <color name="bg_waze">#30CCFC</color>
     <color name="bg_we_chat">#05D268</color>
     <color name="bg_we_play">#00A5BF</color>
     <color name="bg_we_tv">#36B7F6</color>
