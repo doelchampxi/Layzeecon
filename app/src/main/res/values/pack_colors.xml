@@ -31,6 +31,7 @@
     <color name="bg_anteraja">#F45751</color>
         <color name="bg_anx_reader">#265A8E</color>
 <color name="bg_any_desk">#EF443C</color>
+    <color name="bg_anythingcraft">#4E7BFB</color>
     <color name="bg_app_manager">#333333</color>
     <color name="bg_apple_music">#333333</color>
     <color name="bg_apple_tv">#333333</color>
@@ -120,7 +121,7 @@
     <color name="bg_deep_seek">#4D6BFE</color>
     <color name="bg_deezer">#A237FF</color>
     <color name="bg_dentist">#9DDF24</color>
-    <color name="bg_designcraft">#26400F</color>
+    <color name="bg_designcraft">#7BB51C</color>
     <color name="bg_detik">#46286C</color>
     <color name="bg_digital_korlantas">#415EB2</color>
     <color name="bg_disney_plus">#0A4A5C</color>
@@ -251,7 +252,7 @@
     <color name="bg_grab">#02B050</color>
     <color name="bg_granny">#292723</color>
     <color name="bg_green_sm">#478D91</color>
-    <color name="bg_gridcraft">#14532D</color>
+    <color name="bg_gridcraft">#1F9D55</color>
     <color name="bg_hago">#CCBE0E</color>
     <color name="bg_halodoc">#E1004E</color>
     <color name="bg_hay_day">#689B28</color>
@@ -343,6 +344,7 @@
     <color name="bg_lark">#1370BA</color>
     <color name="bg_lawnchair">#3F9BFF</color>
     <color name="bg_lawnicons">#3C95FF</color>
+    <color name="bg_launchercraft">#4E7BFB</color>
     <color name="bg_lazada">#E02486</color>
     <color name="bg_legends_of_runeterra">#951C20</color>
     <color name="bg_lemon8">#CCC500</color>
@@ -503,7 +505,7 @@
     <color name="bg_paper_io2">#131C98</color>
     <color name="bg_paxel">#5E5098</color>
     <color name="bg_pay_pal">#002992</color>
-    <color name="bg_pdfcraft">#710119</color>
+    <color name="bg_pdfcraft">#B70228</color>
     <color name="bg_pegadaian_digital">#00AB4E</color>
     <color name="bg_peggle_blast">#F18021</color>
     <color name="bg_penup">#1987FF</color>
@@ -659,7 +661,7 @@
     <color name="bg_soccer_superstar">#142B57</color>
     <color name="bg_sofascore">#374EF6</color>
     <color name="bg_solar_system">#202030</color>
-    <color name="bg_solidcraft">#333333</color>
+    <color name="bg_solidcraft">#1979E7</color>
     <color name="bg_sound_cloud">#FF5500</color>
     <color name="bg_soundcraft">#14A9C4</color>
     <color name="bg_spotube">#0A40D9</color>
