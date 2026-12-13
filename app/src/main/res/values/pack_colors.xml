@@ -8,6 +8,7 @@
     <color name="bg_adobe_express">#F36D51</color>
     <color name="bg_aegis">#056DAB</color>
     <color name="bg_agoda">#4C4C4C</color>
+    <color name="bg_airasia_move">#023C40</color>
     <color name="bg_airbnb">#FF385C</color>
     <color name="bg_ajaib">#3B83F9</color>
     <color name="bg_akulaku">#E61F1A</color>
@@ -47,6 +48,7 @@
     <color name="bg_band_lab">#CF2514</color>
     <color name="bg_bandcamp">#0FADDA</color>
     <color name="bg_bank_jago">#D89A17</color>
+    <color name="bg_bank_mega">#FFCA08</color>
     <color name="bg_bareksa">#007446</color>
     <color name="bg_bc_amobile">#1844A1</color>
     <color name="bg_bejeweled_blitz">#FD9659</color>
@@ -75,6 +77,7 @@
     <color name="bg_breezy_weather">#5F96D0</color>
     <color name="bg_briar">#93CF20</color>
     <color name="bg_bstation">#009CD9</color>
+    <color name="bg_btn_mobile_banking">#125EFA</color>
     <color name="bg_bukalapak">#E31E53</color>
     <color name="bg_bus_simulator_id">#282C4D</color>
     <color name="bg_business_suite">#0173ED</color>
@@ -97,6 +100,7 @@
     <color name="bg_chat_gpt">#333333</color>
     <color name="bg_chess">#322F2B</color>
     <color name="bg_chrome">#5227E1</color>
+    <color name="bg_citilink">#1E7535</color>
     <color name="bg_clash_of_clans">#561677</color>
     <color name="bg_clash_royale">#3E5EA3</color>
     <color name="bg_claude">#DA7656</color>
@@ -275,6 +279,7 @@
     <color name="bg_immich">#1E83F7</color>
     <color name="bg_imo">#2B579F</color>
     <color name="bg_in_shot">#FF4658</color>
+    <color name="bg_indodana">#02BF58</color>
     <color name="bg_indodax">#0084B5</color>
     <color name="bg_indomaret_poinku">#2A6AAE</color>
     <color name="bg_indrive">#B4E70D</color>
@@ -317,6 +322,7 @@
     <color name="bg_kids_puzzles_2">#FFA50B</color>
     <color name="bg_kindle">#5AA9CC</color>
     <color name="bg_kine_master">#FD403C</color>
+    <color name="bg_kitalulus">#146CB4</color>
     <color name="bg_kiwi">#5AC4D3</color>
     <color name="bg_kiwix">#333333</color>
     <color name="bg_klik_dokter">#4EC59C</color>
@@ -408,6 +414,7 @@
     <color name="bg_microsoft_word">#4590F7</color>
     <color name="bg_minecraft">#5B422D</color>
     <color name="bg_minecraft_trial">#5B422D</color>
+    <color name="bg_mixue">#E50012</color>
     <color name="bg_mob_control">#27B2FA</color>
     <color name="bg_mobile_jkn">#1B66A0</color>
     <color name="bg_mobile_legends">#333333</color>
@@ -426,6 +433,7 @@
     <color name="bg_my_fitness_pal">#0066EE</color>
     <color name="bg_my_im3">#FDD213</color>
     <color name="bg_my_jne">#DA0812</color>
+    <color name="bg_my_mrtj">#0655B1</color>
     <color name="bg_my_pertamina">#1972B4</color>
     <color name="bg_my_sf">#E70D56</color>
     <color name="bg_my_talking_angela2">#A270EE</color>
@@ -511,6 +519,7 @@
     <color name="bg_pipepipe">#680B36</color>
     <color name="bg_pixel_player">#FD995A</color>
     <color name="bg_pixiv">#0196FA</color>
+    <color name="bg_pizza_hut">#EC1019</color>
     <color name="bg_pizza_ready">#D8AC1E</color>
     <color name="bg_plants_vs_zombies">#FF4318</color>
     <color name="bg_plants_vs_zombies_2">#29CB19</color>
@@ -697,6 +706,7 @@
     <color name="bg_tik_tok_lite">#333333</color>
     <color name="bg_tik_tok_studio">#333333</color>
     <color name="bg_tiket_com">#0077E7</color>
+    <color name="bg_tiki">#0632AD</color>
     <color name="bg_timo">#290067</color>
     <color name="bg_tixid">#C19851</color>
     <color name="bg_tokocrypto">#007DA3</color>
