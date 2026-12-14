@@ -37,6 +37,7 @@
     <color name="bg_apple_tv">#333333</color>
     <color name="bg_ar_zone">#1A1E4C</color>
     <color name="bg_arc_search">#2C02B7</color>
+    <color name="bg_aster_mail">#1E56E5</color>
     <color name="bg_astrapay">#0045E5</color>
     <color name="bg_astro">#00A9FF</color>
     <color name="bg_audiomack">#F18306</color>
@@ -277,6 +278,7 @@
     <color name="bg_idn_times">#E32027</color>
     <color name="bg_ikd">#0A69D5</color>
     <color name="bg_ikea">#0057B0</color>
+    <color name="bg_image_toolbox">#5FEA78</color>
     <color name="bg_immich">#1E83F7</color>
     <color name="bg_imo">#2B579F</color>
     <color name="bg_in_shot">#FF4658</color>
@@ -349,6 +351,7 @@
     <color name="bg_legends_of_runeterra">#951C20</color>
     <color name="bg_lemon8">#CCC500</color>
     <color name="bg_lemuroid">#00C64E</color>
+    <color name="bg_libre_cuts">#FF4081</color>
     <color name="bg_libre_office_viewer">#717171</color>
     <color name="bg_libre_torrent">#9728AB</color>
     <color name="bg_libre_tube">#333333</color>
@@ -369,6 +372,7 @@
     <color name="bg_livin">#EFB21D</color>
     <color name="bg_loklok">#470955</color>
     <color name="bg_loop_habit_tracker">#1976D2</color>
+    <color name="bg_loops">#FFE500</color>
     <color name="bg_luanti">#4E9A09</color>
     <color name="bg_ludo_king">#CCA30D</color>
     <color name="bg_lumo">#6D4AFF</color>
@@ -378,9 +382,11 @@
     <color name="bg_ma_xstream">#FE0024</color>
     <color name="bg_magic_chess_go_go">#F07E0C</color>
     <color name="bg_magic_tiles3">#5C66A2</color>
+    <color name="bg_mailfence">#145C97</color>
     <color name="bg_mamikos">#27AB27</color>
     <color name="bg_maps">#34A853</color>
     <color name="bg_markor">#363B5E</color>
+    <color name="bg_mastodon">#5C4DE2</color>
     <color name="bg_material_files">#2278E9</color>
     <color name="bg_materialcraft">#178A9C</color>
     <color name="bg_max">#333333</color>
@@ -507,6 +513,7 @@
     <color name="bg_pay_pal">#002992</color>
     <color name="bg_pdfcraft">#B70228</color>
     <color name="bg_peel">#8C4FBE</color>
+    <color name="bg_peertube">#FF8F37</color>
     <color name="bg_pegadaian_digital">#00AB4E</color>
     <color name="bg_peggle_blast">#F18021</color>
     <color name="bg_penup">#1987FF</color>
@@ -521,6 +528,7 @@
     <color name="bg_pinterest">#E60024</color>
     <color name="bg_pipepipe">#680B36</color>
     <color name="bg_pixel_player">#FD995A</color>
+    <color name="bg_pixelfed">#333333</color>
     <color name="bg_pixiv">#0196FA</color>
     <color name="bg_pizza_hut">#EC1019</color>
     <color name="bg_pizza_ready">#D8AC1E</color>
