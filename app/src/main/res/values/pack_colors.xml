@@ -37,6 +37,7 @@
     <color name="bg_apple_tv">#333333</color>
     <color name="bg_ar_zone">#1A1E4C</color>
     <color name="bg_arc_search">#2C02B7</color>
+    <color name="bg_archive_tune">#0B334F</color>
     <color name="bg_aster_mail">#1E56E5</color>
     <color name="bg_astrapay">#0045E5</color>
     <color name="bg_astro">#00A9FF</color>
@@ -110,6 +111,7 @@
     <color name="bg_cod_mobile">#333333</color>
     <color name="bg_collabora_office">#504999</color>
     <color name="bg_color_note">#C7AE58</color>
+    <color name="bg_comaps">#578056</color>
     <color name="bg_command_and_conquer_rivals">#251C36</color>
     <color name="bg_conversations">#00A000</color>
     <color name="bg_cooking_jam">#FF9BB3</color>
@@ -146,6 +148,7 @@
     <color name="bg_ea_fc_companion">#154862</color>
     <color name="bg_ea_racenet">#0D1042</color>
     <color name="bg_eafc_mobile">#333333</color>
+    <color name="bg_easy_notes">#332F2F</color>
     <color name="bg_easy_share">#4254D6</color>
     <color name="bg_easycash">#00CC65</color>
     <color name="bg_edge">#108EB6</color>
@@ -301,6 +304,7 @@
     <color name="bg_ipot">#192049</color>
     <color name="bg_iron_fox">#FF9D1D</color>
     <color name="bg_isaku">#1A81B7</color>
+    <color name="bg_j2me_loader">#51599F</color>
     <color name="bg_j_and_t">#009F5E</color>
     <color name="bg_jellyfin">#333333</color>
     <color name="bg_jenius">#06B0ED</color>
@@ -348,6 +352,7 @@
     <color name="bg_lawnicons">#3C95FF</color>
     <color name="bg_launchercraft">#4E7BFB</color>
     <color name="bg_lazada">#E02486</color>
+    <color name="bg_lean_type">#26064C</color>
     <color name="bg_legends_of_runeterra">#951C20</color>
     <color name="bg_lemon8">#CCC500</color>
     <color name="bg_lemuroid">#00C64E</color>
@@ -459,6 +464,7 @@
     <color name="bg_net_short">#FA292A</color>
     <color name="bg_netflix">#CE0E17</color>
     <color name="bg_new_pipe">#CD201F</color>
+    <color name="bg_next_player">#8FD4D1</color>
     <color name="bg_nextcloud">#0D96E0</color>
     <color name="bg_nextcloud_talk">#0D97E2</color>
     <color name="bg_nike_run_club">#333333</color>
@@ -591,6 +597,7 @@
     <color name="bg_retro_arch">#1A1A1A</color>
     <color name="bg_revenge">#B23941</color>
     <color name="bg_revenge_manager">#B43741</color>
+    <color name="bg_rhythm">#583C93</color>
     <color name="bg_riot_mobile">#FF394C</color>
     <color name="bg_roblox">#345FFB</color>
     <color name="bg_royal_match">#2A3B77</color>
@@ -659,6 +666,7 @@
     <color name="bg_simobi_plus">#B51A17</color>
     <color name="bg_simp_music">#FF4F5C</color>
     <color name="bg_simple_blackboard">#000000</color>
+    <color name="bg_simple_keyboard">#5796FF</color>
     <color name="bg_simple_login">#CD2B7E</color>
     <color name="bg_smart_switch">#6692EC</color>
     <color name="bg_smart_things">#0080FB</color>
@@ -745,8 +753,10 @@
     <color name="bg_uno">#EC1D27</color>
     <color name="bg_v_appstore">#3259D4</color>
     <color name="bg_vectorcraft">#E8573F</color>
+    <color name="bg_vela">#106865</color>
     <color name="bg_via_browser">#FF3E00</color>
     <color name="bg_viber">#7D5EF2</color>
+    <color name="bg_videomator">#226B5F</color>
     <color name="bg_vidio">#EA1639</color>
     <color name="bg_vision_plus">#08E2D1</color>
     <color name="bg_viu">#FEC119</color>
@@ -786,6 +796,7 @@
     <color name="bg_wikipedia">#333333</color>
     <color name="bg_wild_rift">#0D7390</color>
     <color name="bg_wink">#333333</color>
+    <color name="bg_winlator">#0285CC</color>
     <color name="bg_wondr">#DFEF59</color>
     <color name="bg_wordcraft">#3B5BDB</color>
     <color name="bg_worms_zone">#333333</color>
@@ -811,6 +822,7 @@
     <color name="bg_zalora">#333333</color>
     <color name="bg_zepeto">#715DF4</color>
     <color name="bg_zepp_life">#FF7C03</color>
+    <color name="bg_zip_xtract">#234766</color>
     <color name="bg_zoom">#005AF2</color>
     <color name="bg_app_flowy">#F2C834</color>
     <color name="bg_battle_net">#00AEFF</color>
