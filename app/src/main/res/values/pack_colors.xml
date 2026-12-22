@@ -908,6 +908,7 @@
     <color name="bg_purple_tv">#8338FC</color>
     <color name="bg_metamask">#FF5D17</color>
     <color name="bg_okx_wallet">#9AED2C</color>
+    <color name="bg_olauncher">#333333</color>
     <color name="bg_phantom">#9886E5</color>
     <color name="bg_trust_wallet">#0500FF</color>
     <color name="bg_tradingview">#131722</color>
